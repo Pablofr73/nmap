@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # 📡 Guía Práctica de Nmap en Español
 
 Apuntes para usar **Nmap** desde cero. Todo lo que uso para descubrir equipos, auditar puertos y detectar servicios en una red, explicado de forma sencilla.
@@ -14,6 +13,5 @@ Apuntes para usar **Nmap** desde cero. Todo lo que uso para descubrir equipos, a
 
 ## ⚡ Estas son mis notas personales y lo que suelo usar en su mayoría de veces, si quieres saber mas información puedes consultar su pagina oficial.
 
-* **[Documentación en español] (https://nmap.org/man/es/index.html) versiones pasadas.
-
-* **[Documentación en ingles] (https://nmap.org/book/man.html) versión mas reciente.
+- **[Documentación en español](https://nmap.org/man/es/index.html)** (versiones pasadas).
+- **[Documentación en inglés](https://nmap.org/book/man.html)** (versión más reciente).
