@@ -52,7 +52,7 @@ Nmap done: 1 IP address (1 host up) scanned in 14.40 seconds
 
 ## Comandos mas comunes.
 
- Pon ** `nmap` en tu consola te da una lista de opciones similar a esta, aun que sirve como guía de los comandos mas habituales muchas  veces vas a ocupar otros diferentes depende tus necesidades.
+ Pon **`nmap`** en tu consola te da una lista de opciones similar a esta, aun que sirve como guía de los comandos mas habituales muchas  veces vas a ocupar otros diferentes depende tus necesidades.
 
 ```bash
 Nmap 7.99SVN ( https://nmap.org )
